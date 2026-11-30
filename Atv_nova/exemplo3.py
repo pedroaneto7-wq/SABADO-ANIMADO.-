@@ -33,10 +33,13 @@ def ler_dados_clientes():
         print(f'idade:{cliente.idade}')
         print(f'altura:{cliente.altura}')
         print('='*30)
+
 novo_cliente = clientes(
     nome = input('digite seu nome:'),
     idade = int(input('digite sua idade:')),
     altura = float(input('digite sua altura:'))
 )
 lista_clientes.append(novo_cliente)
+
 salvar_cliente(lista_clientes)
+ler_dados_clientes()
